@@ -9,7 +9,19 @@
   "repository": "https://github.com/Strompreise-Schweiz/elektra-gretzenbach",
   "site": "https://data.strompreise-schweiz.ch/elektra-gretzenbach/",
   "checks": "https://data.strompreise-schweiz.ch/elektra-gretzenbach/checks.json",
-  "products": [],
+  "products": [
+    {
+      "id": "standard",
+      "name": "Primeo Standard + Primeo Standard",
+      "default": [
+        2027
+      ],
+      "years": {
+        "2027": "https://data.strompreise-schweiz.ch/elektra-gretzenbach/products/standard/2027.json"
+      },
+      "days": null
+    }
+  ],
   "tariffs": {
     "current": "https://data.strompreise-schweiz.ch/elektra-gretzenbach/tariffs/current.json",
     "years": {
