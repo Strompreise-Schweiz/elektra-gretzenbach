@@ -1,0 +1,22 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/source-config/v1.schema.json",
+  "slug": "elektra-gretzenbach",
+  "name": "Elektra Gretzenbach AG",
+  "country": "CH",
+  "vse_id": "CH10995012345",
+  "elcom_id": 834,
+  "tariffs": [
+    {
+      "name": "tariffs-2026-2027",
+      "url": "https://www.primeo-energie.ch/magnolia/dam/jcr:c44721f2-4359-4a7e-9d54-9f783a8a13ad/ELAG.json"
+    }
+  ],
+  "prices": [
+    {
+      "id": "dynamic",
+      "name": "Primeo Dynamisch",
+      "url": "https://tarife.primeo-energie.ch/api/v1/tariffs",
+      "note": "One response holds grid, electricity and integrated. The API calls the tariff NetzDynamisch. The yearly file of Elektra Gretzenbach names the API of Primeo Energie."
+    }
+  ]
+}
