@@ -1,5 +1,5 @@
 {
-  "$comment": "Stable entry point for this utility. Every path under data/ is also served under site. Start with products: the default product is what a household pays without choosing anything.",
+  "$comment": "Stable entry point for this utility. Every path under data/ is also served under site. Start with tariffs: basicSupply of a yearly file names the tariffs of a household in the basic supply.",
   "organization": "Elektra Gretzenbach AG",
   "slug": "elektra-gretzenbach",
   "vse_id": "CH10995012345",
@@ -9,19 +9,6 @@
   "repository": "https://github.com/Strompreise-Schweiz/elektra-gretzenbach",
   "site": "https://data.strompreise-schweiz.ch/elektra-gretzenbach/",
   "checks": "https://data.strompreise-schweiz.ch/elektra-gretzenbach/checks.json",
-  "products": [
-    {
-      "id": "standard",
-      "name": "Primeo Standard + Primeo Standard",
-      "default": [
-        2027
-      ],
-      "years": {
-        "2027": "https://data.strompreise-schweiz.ch/elektra-gretzenbach/products/standard/2027.json"
-      },
-      "days": null
-    }
-  ],
   "tariffs": {
     "current": "https://data.strompreise-schweiz.ch/elektra-gretzenbach/tariffs/current.json",
     "years": {
