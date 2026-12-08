@@ -7,7 +7,7 @@
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "8.2.0",
+      "version": "9.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -27,6 +27,22 @@
       }
     ],
     "corrections": []
+  },
+  "basicSupply": {
+    "electricity": {
+      "tariff": "electricity-primeo-standard-ne7-42eb6b",
+      "from": "utility"
+    },
+    "grid": {
+      "tariff": "grid-primeo-standard-ne7-42eb6b",
+      "from": "utility"
+    },
+    "regionalFees": {
+      "tariffs": [
+        "regional-fees-primeo-standard-ne7-42eb6b"
+      ],
+      "from": "project"
+    }
   },
   "tariffs": [
     {
@@ -4398,6 +4414,9 @@
           "regional-fees-primeo-standard-ne7-617484",
           "regional-fees-primeo-standard-ne7-9ecedb",
           "regional-fees-primeo-standard-ne7-0b5393"
+        ],
+        "usual": [
+          "regional-fees-primeo-standard-ne7-42eb6b"
         ]
       }
     }

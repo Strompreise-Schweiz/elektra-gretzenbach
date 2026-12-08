@@ -76,25 +76,15 @@
             "tariff": "regional-fees-primeo-aktiv-ne7",
             "name": "Primeo Aktiv",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.010037}]
+            "energy": [{"unit": "CHF_kWh", "value": 0.010037}],
+            "optional": true
           },
           {
             "tariff": "regional-fees-primeo-dynamisch-ne7",
             "name": "Primeo Dynamisch",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.010037}]
-          },
-          {
-            "tariff": "regional-fees-primeo-standard-ne7-04575d",
-            "name": "Primeo Standard",
-            "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.010037}]
-          },
-          {
-            "tariff": "regional-fees-primeo-standard-ne7-0b5393",
-            "name": "Primeo Standard",
-            "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.010037}]
+            "energy": [{"unit": "CHF_kWh", "value": 0.010037}],
+            "optional": true
           },
           {
             "tariff": "regional-fees-primeo-standard-ne7-42eb6b",
@@ -103,28 +93,46 @@
             "energy": [{"unit": "CHF_kWh", "value": 0.010037}]
           },
           {
+            "tariff": "regional-fees-primeo-standard-ne7-04575d",
+            "name": "Primeo Standard",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.010037}],
+            "optional": true
+          },
+          {
+            "tariff": "regional-fees-primeo-standard-ne7-0b5393",
+            "name": "Primeo Standard",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.010037}],
+            "optional": true
+          },
+          {
             "tariff": "regional-fees-primeo-standard-ne7-54907b",
             "name": "Primeo Standard",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.010037}]
+            "energy": [{"unit": "CHF_kWh", "value": 0.010037}],
+            "optional": true
           },
           {
             "tariff": "regional-fees-primeo-standard-ne7-552e03",
             "name": "Primeo Standard",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.010037}]
+            "energy": [{"unit": "CHF_kWh", "value": 0.010037}],
+            "optional": true
           },
           {
             "tariff": "regional-fees-primeo-standard-ne7-617484",
             "name": "Primeo Standard",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.010037}]
+            "energy": [{"unit": "CHF_kWh", "value": 0.010037}],
+            "optional": true
           },
           {
             "tariff": "regional-fees-primeo-standard-ne7-9ecedb",
             "name": "Primeo Standard",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.010037}]
+            "energy": [{"unit": "CHF_kWh", "value": 0.010037}],
+            "optional": true
           }
         ]
       }
@@ -292,13 +300,12 @@
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "8.2.0",
+      "version": "9.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "tariffs": "tariffs/2027.json",
     "days": null,
     "notes": [
-      "Gretzenbach (2576): 7 tariffs named Primeo Standard (regional-fees-primeo-standard-ne7-04575d, regional-fees-primeo-standard-ne7-0b5393, regional-fees-primeo-standard-ne7-42eb6b, regional-fees-primeo-standard-ne7-54907b, regional-fees-primeo-standard-ne7-552e03, regional-fees-primeo-standard-ne7-617484, regional-fees-primeo-standard-ne7-9ecedb), usually variants of one fee: mark those a household does not pay with regionalFees.optional",
       "metering is not in the total: several tariffs fit, add the one that applies from components.metering.options"
     ]
   }
